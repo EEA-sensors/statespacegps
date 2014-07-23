@@ -90,6 +90,9 @@ se_cov  = @(t) s^2 * exp(-t.^2/2/ell^2);
 % Test SEs in state-space form
 %
 
+% Turn off the almost-singularity warnings that we get.
+warning off MATLAB:nearlySingularMatrix;
+
 order_list = 1:20;
 
 ctay = ((pi-1)/sqrt(2))^2;

@@ -22,6 +22,10 @@
 %%
 % Compute errors for plotting
 %
+
+    % Turn off the almost-singularity warnings that we get.
+    warning off MATLAB:nearlySingularMatrix;
+
     err_list1 = [];
     err_list2 = [];
     err_list3 = [];
