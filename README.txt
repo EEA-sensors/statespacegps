@@ -1,7 +1,22 @@
+
+Authors: Simo Sarkka (and Robert Piche)
+
+** Overview
+
 This repository contains the Matlab codes to reproduce the results in the paper
 
-"S. Sarkka and R. Piche (2014). On convergence and accuracy of state-space approximations of squared exponential covariance functions. To appear in Proceedings of MLSP."
+[1] S. Sarkka and R. Piche (2014). On convergence and accuracy of state-space approximations of squared exponential covariance functions. In Proceedings of MLSP.
 
 The software is distributed under the GNU General Public Licence (version 2 or later); please refer to the file  Licence.txt, included with the software, for details.
+
+** Instructions
+
+To generate Figure 1 in the paper [1], issue the following command at Matlab prompt:
+
+   conv_test1
+
+To generate Figures 1-3, issue the following command:
+
+   gp_test1
 
 
