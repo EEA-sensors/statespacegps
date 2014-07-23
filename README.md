@@ -10,9 +10,13 @@ This repository contains the Matlab codes to reproduce the results in the paper
 
 The software is distributed under the GNU General Public Licence (version 2 or later); please refer to the file  Licence.txt, included with the software, for details.
 
-# Instructions #
+# Instructions for Use #
 
-To generate Figure 1 in the paper above, issue the following command at Matlab prompt:
+1. Clone the git repository to some local directory. The Matlab codes can be found in the *matlab/* subfolder. 
+
+1. Start Matlab and change the current directory to the *matlab/* subfolder in the repository.
+
+1. To generate Figure 1 in the paper above, issue the following command at Matlab prompt:
 
 
 ```
@@ -20,11 +24,11 @@ To generate Figure 1 in the paper above, issue the following command at Matlab p
    conv_test1
 ```
 
-To generate Figures 2-3, issue the following command:
+1. To generate Figures 2-3, issue the following command:
 
 ```
 #!matlab
    gp_test1
 ```
 
-You should find the generated *.eps files in the current directory.
+After running the above commands, you should find the generated *.eps files in the current directory (which should be the subfolder *matlab/*).
