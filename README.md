@@ -32,6 +32,6 @@ Please proceed as follows:
 
 After running the above commands, you should find the generated eps-files in the current directory (which should be the subfolder *matlab/*).
 
-# Sub tracking and commenting #
+# Bug tracking and commenting #
 
 To report a bug or formally suggest improvements, please use the *Issues*-link on the left. You can also find some more information and give free-form comments on the page behind the *Wiki*-link on the left.
