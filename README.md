@@ -17,15 +17,12 @@ The software is distributed under the GNU General Public Licence (version 2 or l
 1. Start Matlab and change the current directory to the *matlab/* subfolder in the repository.
 
 1. To generate Figure 1 in the paper above, issue the following command at Matlab prompt:
-
-
 ```
 #!matlab
    conv_test1
 ```
 
 1. To generate Figures 2-3, issue the following command:
-
 ```
 #!matlab
    gp_test1
