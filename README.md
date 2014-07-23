@@ -14,9 +14,9 @@ The software is distributed under the GNU General Public Licence (version 2 or l
 
 Please proceed as follows:
 
-* Clone the git repository to some local directory. The Matlab codes can be found in the *matlab/* subfolder. 
+* Clone the git repository to some local directory. The Matlab codes can be found in the **matlab/** subfolder. If you wish not use the git, you can also download the repository contents via the **Download**-link on the left.
 
-* Start Matlab and change the current directory to the *matlab/* subfolder in the repository.
+* Start Matlab and change the current directory to the **matlab/** subfolder in the repository.
 
 * To generate Figure 1 in the paper above, issue the following command at Matlab prompt:
 ```
@@ -30,8 +30,8 @@ Please proceed as follows:
    gp_test1
 ```
 
-After running the above commands, you should find the generated eps-files in the current directory (which should be the subfolder *matlab/*).
+After running the above commands, you should find the generated eps-files in the current directory (which should be the subfolder **matlab/**).
 
 # Bug tracking and commenting #
 
-To report a bug or formally suggest improvements, please use the *Issues*-link on the left. You can also find some more information and give free-form comments on the page behind the *Wiki*-link on the left.
+To report a bug or formally suggest improvements, please use the **Issues**-link on the left. You can also find some more information and give free-form comments on the page behind the **Wiki**-link on the left. 
