@@ -1,7 +1,6 @@
+Authors: Simo Sarkka <simo.sarkka@aalto.fi> (joint work with Robert Piche)
 
-Authors: Simo Sarkka (and Robert Piche)
-
-** Overview
+** Overview **
 
 This repository contains the Matlab codes to reproduce the results in the paper
 
@@ -9,7 +8,7 @@ This repository contains the Matlab codes to reproduce the results in the paper
 
 The software is distributed under the GNU General Public Licence (version 2 or later); please refer to the file  Licence.txt, included with the software, for details.
 
-** Instructions
+** Instructions **
 
 To generate Figure 1 in the paper [1], issue the following command at Matlab prompt:
 
@@ -18,5 +17,4 @@ To generate Figure 1 in the paper [1], issue the following command at Matlab pro
 To generate Figures 1-3, issue the following command:
 
    gp_test1
-
 
