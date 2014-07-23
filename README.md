@@ -12,17 +12,19 @@ The software is distributed under the GNU General Public Licence (version 2 or l
 
 # Instructions for Use #
 
-1. Clone the git repository to some local directory. The Matlab codes can be found in the *matlab/* subfolder. 
+Please proceed as follows:
 
-1. Start Matlab and change the current directory to the *matlab/* subfolder in the repository.
+* Clone the git repository to some local directory. The Matlab codes can be found in the *matlab/* subfolder. 
 
-1. To generate Figure 1 in the paper above, issue the following command at Matlab prompt:
+* Start Matlab and change the current directory to the *matlab/* subfolder in the repository.
+
+* To generate Figure 1 in the paper above, issue the following command at Matlab prompt:
 ```
 #!matlab
    conv_test1
 ```
 
-1. To generate Figures 2-3, issue the following command:
+* To generate Figures 2-3, issue the following command:
 ```
 #!matlab
    gp_test1
