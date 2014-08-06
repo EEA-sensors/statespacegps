@@ -1,3 +1,6 @@
+Source codes for reproducing the numerical experiments in S. Sarkka and R. Piche (2014), On convergence and accuracy of state-space approximations of squared exponential covariance functions.
+
+
 # Authors #
 
 Simo Särkkä <simo.sarkka@aalto.fi> (joint work with Robert Piche)
